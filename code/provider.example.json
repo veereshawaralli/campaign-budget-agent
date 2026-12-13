@@ -1,0 +1,13 @@
+{
+  "provider": "OpenAI",
+  "base_url": "https://api.openai.com/v1",
+  "key_env": "OPENAI_API_KEY",
+  "text_model": "gpt-5.4-mini-2026-03-17",
+  "vision_model": "gpt-5.4-mini-2026-03-17",
+  "max_completion_tokens": 4096,
+  "max_cost_usd": 0,
+  "prices_per_million": {
+    "gpt-5.4-mini-2026-03-17": {"input": 0.75, "cached": 0.075, "output": 4.50},
+    "gpt-5.4-2026-03-05": {"input": 2.50, "cached": 0.25, "output": 15.00}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "provider": "Local",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "key_env": "",
+  "text_model": "local-vision",
+  "vision_model": "local-vision",
+  "max_completion_tokens": 4096,
+  "timeout_seconds": 120,
+  "max_cost_usd": 1,
+  "max_calls": 80,
+  "prices_per_million": {
+    "local-vision": {"input": 0, "cached": 0, "output": 0}
+  }
+}
